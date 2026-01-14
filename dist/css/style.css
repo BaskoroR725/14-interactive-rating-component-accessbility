@@ -1,0 +1,72 @@
+:root {
+  --clr-orange: hsl(25, 97%, 53%);
+  --clr-white: hsl(0, 100%, 100%);
+  --clr-grey-light: hsl(217, 12%, 63%);
+  --clr-grey-medium: hsl(213, 19%, 18%);
+  --clr-grey-dark: hsl(216, 12%, 8%);
+  --clr-black-blue: hsl(213, 19%, 12%);
+  --ff-main: 'Overpass', sans-serif;
+  --fw-reg: 400;
+  --fw-bold: 700;
+  --fs-body: 0.9375rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+body {
+  font-family: var(--ff-main);
+  background-color: var(--clr-grey-dark);
+  color: var(--clr-white);
+  font-size: var(--fs-body);
+  display: grid;
+  place-content: center;
+  min-block-size: 100vh;
+  padding-inline: 1.5rem;
+  line-height: 1.5;
+}
+
+h1, p {
+  margin: 0;
+}
+
+img, svg {
+  display: block;
+  max-inline-size: 100%;
+}
+
+.card {
+  background-color: var(--clr-black-blue);
+  padding: clamp(1.5rem, 5vw, 2rem);
+  border-radius: 1.875rem;
+  max-inline-size: 25.75rem;
+}
+.card__icon-container {
+  background-color: var(--clr-grey-medium);
+  inline-size: 3rem;
+  aspect-ratio: 1;
+  display: grid;
+  place-content: center;
+  border-radius: 50%;
+  margin-block-end: 1.875rem;
+}
+.card__title {
+  font-size: 1.75rem;
+  font-weight: var(--fw-bold);
+  margin-block-end: 0.75rem;
+}
+.card__description {
+  color: var(--clr-grey-light);
+  line-height: 1.6;
+  margin-block-end: 1.5rem;
+  font-size: 0.9375rem;
+}
+
+/*# sourceMappingURL=style.css.map */

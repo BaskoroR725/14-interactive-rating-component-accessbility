@@ -1,0 +1,17 @@
+:root{
+  // Primary color
+  --clr-orange: hsl(25, 97%, 53%);
+  
+  // Neutral
+  --clr-white: hsl(0, 100%, 100%);
+  --clr-grey-light: hsl(217, 12%, 63%);
+  --clr-grey-medium: hsl(213, 19%, 18%);
+  --clr-grey-dark: hsl(216, 12%, 8%);
+  --clr-black-blue: hsl(213, 19%, 12%); // Background card
+
+  // Typography color
+  --ff-main: 'Overpass', sans-serif;
+  --fw-reg: 400;
+  --fw-bold: 700;
+  --fs-body: 0.9375rem;
+}

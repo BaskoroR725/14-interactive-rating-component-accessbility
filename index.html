@@ -6,6 +6,11 @@
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dist/css/style.css">
+
   <title>Frontend Mentor | Interactive rating component</title>
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
@@ -15,17 +20,50 @@
   </style>
 </head>
 <body>
+  <main>
+    <article class='card' id='rating-state'>
+      <div class="card__icon-container">
+        <img src="images/icon-star.svg" alt="" aria-hidden='true'>
+      </div>
+
+      <h1 class='card__title' >How did we do?</h1>
+      <p class='card__description' >
+        Please let us know how we did with your support request. All feedback is appreciated 
+  to help us improve our offering!
+      </p>
+
+      <form class='card__form'>
+        <div class='card__rating'>
+          <div class='rating-group'>
+            <input type="radio" name='rating' id='r-1' value='1' class='rating-group__input'>
+            <label for="r-1" class='rating-group__label'>1</label>
+          </div>
+          <div class='rating-group'>
+            <input type="radio" name='rating' id='r-2' value='2' class='rating-group__input'>
+            <label for="r-2" class='rating-group__label'>2</label>
+          </div>
+          <div class='rating-group'>
+            <input type="radio" name='rating' id='r-3' value='3' class='rating-group__input'>
+            <label for="r-3" class='rating-group__label'>3</label>
+          </div>
+          <div class='rating-group'>
+            <input type="radio" name='rating' id='r-4' value='4' class='rating-group__input'>
+            <label for="r-4" class='rating-group__label'>4</label>
+          </div>
+          <div class='rating-group'>
+            <input type="radio" name='rating' id='r-5' value='5' class='rating-group__input'>
+            <label for="r-5" class='rating-group__label'>5</label>
+          </div>
+        </div>
+
+        <button type='submit' class='card__submit-btn' >Submit</button>
+      </form>
+
+    </article>
+  </main>
 
   <!-- Rating state start -->
 
-  How did we do?
-
-  Please let us know how we did with your support request. All feedback is appreciated 
-  to help us improve our offering!
-
-  1 2 3 4 5
-
-  Submit
 
   <!-- Rating state end -->
 
