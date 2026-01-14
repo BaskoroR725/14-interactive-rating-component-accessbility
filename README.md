@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://github.com/BaskoroR725/11-time-tracking-js-fetch.git](https://github.com/BaskoroR725/11-time-tracking-js-fetch.git)
-- Live Site URL: [https://baskoror725.github.io/11-time-tracking-js-fetch/](https://baskoror725.github.io/11-time-tracking-js-fetch/)
+- Solution URL: [Solution url](https://github.com/BaskoroR725/14-interactive-rating-component-accessbility.git)
+- Live Site URL: [Live site](https://baskoror725.github.io/14-interactive-rating-component-accessbility/)
 
 ## My process
 
