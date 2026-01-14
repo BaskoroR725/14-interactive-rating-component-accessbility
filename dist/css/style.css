@@ -68,5 +68,105 @@ img, svg {
   margin-block-end: 1.5rem;
   font-size: 0.9375rem;
 }
+.card__submit-btn {
+  inline-size: 100%;
+  background-color: var(--clr-orange);
+  color: var(--clr-white);
+  border: none;
+  border-radius: 2rem;
+  padding-block: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.125rem;
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.card__submit-btn:hover, .card__submit-btn:focus-visible {
+  background-color: var(--clr-white);
+  color: var(--clr-orange);
+  outline: none;
+}
+.card--thank-you {
+  text-align: center;
+}
+.card--thank-you .card__illustration {
+  margin-block-end: 2rem;
+  display: flex;
+  justify-content: center;
+}
+.card--thank-you .card__selection-badge {
+  display: inline-block;
+  background-color: var(--clr-grey-medium);
+  color: var(--clr-orange);
+  padding: 0.5rem 1.25rem;
+  border-radius: 1.5rem;
+  margin-block-end: 2rem;
+  font-size: 0.9375rem;
+}
+.card--thank-you .card__title {
+  margin-block-end: 1rem;
+}
+
+.card__ratings {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  inline-size: 100%;
+  margin-block-end: 2rem;
+  gap: 0.5rem;
+}
+
+.rating-group {
+  position: relative;
+  list-style: none;
+  flex-shrink: 0;
+}
+.rating-group__input {
+  position: absolute;
+  opacity: 0;
+  inline-size: 0;
+  block-size: 0;
+}
+.rating-group__label {
+  --size: 3.125rem;
+  display: grid;
+  place-content: center;
+  inline-size: var(--size);
+  aspect-ratio: 1;
+  background-color: var(--clr-grey-medium);
+  color: var(--clr-grey-light);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: var(--fw-bold);
+  padding-block-start: 0.2rem;
+}
+.rating-group__label:hover {
+  background-color: var(--clr-grey-light);
+  color: var(--clr-white);
+}
+.rating-group__input:checked + .rating-group__label {
+  background-color: var(--clr-orange);
+  color: var(--clr-white);
+}
+.rating-group__input:focus-visible + .rating-group__label {
+  outline: 2px solid var(--clr-orange);
+  outline-offset: 4px;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  margin-block-start: 2rem;
+  color: var(--clr-grey-light);
+}
+.attribution a {
+  color: var(--clr-orange);
+  text-decoration: none;
+  font-weight: var(--fw-bold);
+}
+.attribution a:hover {
+  text-decoration: underline;
+}
 
 /*# sourceMappingURL=style.css.map */
